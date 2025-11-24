@@ -29,7 +29,7 @@
 }
 
 .textos .titulo {
-  font-family: "Krona One", sans-serif;
+  font-family: 'Krona One', sans-serif;
   font-size: 26px;
   color: var(--azul-escuro);
   display: flex;
@@ -37,7 +37,7 @@
 }
 
 .textos .infos {
-  font-family: "Montserrat", sans-serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 20px;
   color: #0c0421;
   line-height: 2rem;
@@ -92,7 +92,7 @@
 }
 
 .cabecalho-modal .cabecalho-titulo-modal {
-  font-family: "Krona One", sans-serif;
+  font-family: 'Krona One', sans-serif;
   font-size: 26px;
   color: var(--azul-escuro);
   margin: 10px 0;
@@ -131,7 +131,7 @@
 }
 
 .inputs-modal label {
-  font-family: "Montserrat", sans-serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 16px;
   color: #0c0421;
   font-weight: bold;
@@ -175,7 +175,7 @@
 }
 
 .btn-enviar {
-  font-family: "Montserrat", sans-serif;
+  font-family: 'Montserrat', sans-serif;
   width: 80%;
   border: none;
   border-radius: 40px;
@@ -222,7 +222,7 @@
 }
 
 .cabecalho-modal-enviado .cabecalho-titulo-modal-enviado {
-  font-family: "Krona One", sans-serif;
+  font-family: 'Krona One', sans-serif;
   font-size: 26px;
   color: var(--azul-escuro);
   margin: 10px 0;
@@ -234,7 +234,7 @@
 }
 
 .btn-fechar {
-  font-family: "Montserrat", sans-serif;
+  font-family: 'Montserrat', sans-serif;
   width: 40%;
   border: none;
   border-radius: 40px;
@@ -282,7 +282,7 @@
 }
 
 .modal-popup-conteudo-cabecalho {
-  font-family: "Krona One", sans-serif;
+  font-family: 'Krona One', sans-serif;
   font-size: 26px;
   font-weight: 400;
   margin: 0 0 10px 0;
@@ -356,7 +356,7 @@ dialog::backdrop {
 }
 
 .cabecalho-modal-inscrito .cabecalho-titulo-modal-inscrito {
-  font-family: "Krona One", sans-serif;
+  font-family: 'Krona One', sans-serif;
   font-size: 26px;
   color: var(--azul-escuro);
   margin: 10px 0;
