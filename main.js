@@ -1,3 +1,5 @@
+let ultimoElementoFocado;
+
 function alternarSubmenu(item, mostrar) {
   const submenu = item.querySelector('.submenu');
 
@@ -20,7 +22,10 @@ function alternarModal(modalId, abrir) {
   modal.style.display = abrir ? 'block' : 'none';
 
   if (abrir) {
+    ultimoElementoFocado = document.activeElement;
     gerenciarFocoModal(modalId);
+  } else if (ultimoElementoFocado) {
+    ultimoElementoFocado.focus();
   }
 
   document.body.style.overflow = abrir ? 'hidden' : 'auto';
@@ -35,6 +40,26 @@ function gerenciarFocoModal(modalId) {
   const primeiroElemento = elementosModal[0];
 
   primeiroElemento.focus();
+
+  modal.addEventListener('keydown', (event) => {
+    if (event.key === 'Tab') {
+      if (event.shiftKey) {
+        //Se a tecla Shift+tab for pressionada, e o foco estiver no primeiro elemento, mover para o ultimo
+        if (document.activeElement === primeiroElemento) {
+          event.preventDefault();
+          ultimoElemento.focus();
+        }
+      } else {
+        //Se a tecla Tab for pressionada, e o foco estiver no ultimo, mover para o primeiro
+        if (
+          document.activeElement === ultimoElemento ||
+          !modal.contains(document.activeElement)
+        ) {
+          event.preventDefault();
+        }
+      }
+    }
+  });
 }
 
 //selecionar todos os cabecalho__lista-item
@@ -65,4 +90,29 @@ document.addEventListener('keydown', (event) => {
     });
   }
 });
+
+document.querySelectorAll('.botao-acordeao').forEach((button) => {
+  button.addEventListener('click', () => alternarAcordeao(button));
+});
+
+function alternarAcordeao(button) {
+  const isAlreadyOpen = button.getAttribute('aria-expanded') === 'true';
+
+  document.querySelectorAll('.botao-acordeao').forEach((btn) => {
+    btn.setAttribute('aria-expanded', 'false');
+
+    const content = btn.nextElementSibling;
+    content.classList.remove('expandido');
+    content.setAttribute('aria-hidden', 'true');
+  });
+
+  if (!isAlreadyOpen) {
+    button.setAttribute('aria-expanded', 'true');
+
+    const content = button.nextElementSibling;
+    content.classList.add('expandido');
+
+    content.setAttribute('aria-hidden', 'false');
+  }
+}
 
