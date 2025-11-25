@@ -14,6 +14,13 @@ function alternarSubmenu(item, mostrar) {
   }
 }
 
+function alternarModal(modalId, abrir) {
+  const modal = document.querySelector(`#${modalId}`);
+
+  modal.style.display = abrir ? 'block' : 'none';
+  document.body.style.overflow = abrir ? 'hidden' : 'auto';
+}
+
 //selecionar todos os cabecalho__lista-item
 document.querySelectorAll('.cabecalho__lista-item').forEach((item) => {
   //adicionar um ouvinte mouseover
@@ -30,5 +37,14 @@ document.querySelectorAll('.cabecalho__lista-item').forEach((item) => {
 
     alternarSubmenu(item, !isDisplayed);
   });
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    alternarModal('ver-modal-inscrito', false);
+    document.querySelectorAll('.cabecalho__lista-item').forEach((item) => {
+      alternarSubmenu(item, false);
+    });
+  }
 });
 
