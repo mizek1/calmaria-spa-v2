@@ -40,7 +40,7 @@
   outline: none;
   width: 65%;
   margin-left: 3.2rem;
-  font-family: "Montserrat", sans-serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 22px;
   color: #0c0421;
 }
@@ -52,7 +52,7 @@
   border-radius: 0 65px 65px 0;
   border: none;
   font-size: 18px;
-  font-family: "Montserrat";
+  font-family: 'Montserrat';
   cursor: pointer;
 }
 

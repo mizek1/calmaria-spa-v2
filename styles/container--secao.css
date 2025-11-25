@@ -32,7 +32,7 @@
   .container__secao--conteudo
   .container__secao--conteudo--textos
   .container__secao--conteudo--textos-titulo {
-  font-family: "Krona One", sans-serif;
+  font-family: 'Krona One', sans-serif;
   font-size: 2.6rem;
   font-weight: 400;
   color: var(--azul-escuro);
@@ -42,7 +42,7 @@
   .container__secao--conteudo
   .container__secao--conteudo--textos
   .container__secao--conteudo--textos-infos {
-  font-family: "Montserrat", sans-serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 1.5rem;
   color: #0c0421;
   margin: 16px 0;
